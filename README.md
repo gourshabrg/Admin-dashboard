@@ -1,5 +1,7 @@
 # Admin Dashboard - Analytics & Reporting (MEAN)
 
+# Image - https://drive.google.com/drive/folders/1Tpxk01KrbPkjKNXmHZK9xG9Ohr2dfuQj?usp=drive_link
+
 A role-based admin dashboard built with **Angular 17** + **Node/Express** + **MongoDB**.  
 It includes authentication, user management, and a full analytics suite with charts, KPI cards, and a revenue breakdown view.
 
